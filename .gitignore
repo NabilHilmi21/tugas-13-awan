@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+vite.config.d.ts
+
+# Environment configuration (Twelve-Factor III: never commit real env files)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Local database & runtime artifacts
+*.sqlite*
+*.db*
+logs/
+*.log
+npm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+.playwright-mcp/
